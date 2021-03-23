@@ -32,10 +32,8 @@ END
 |10A | ADD X |
 |10B | BUN CHK I |
 |  | END |
-
-
-# Risoluzione Esercizio 1 #
-
+<details>
+<summary>Soluzione esercizio 1 :question:</summary><br>
 <table><thead><th> Indirizzo </th><th>  </th><th> Contenuto di AC </th><th> Contenuto E </th></thead><tbody>
 <tr><td> 100 </td><td> Si carica in AC X, che ha il contenuto che vedete in tabella. Il contenuto è dato dall'operatore AND (OPR = 000, quindi dal secondo al quarto bit), <br> dall'indirizzo Y (105 in hex, che va a formare la parte dal 5° al 16° bit) e da I (che non essendo presente mette a 0 il primo bit) </td><td> 0000 0001 0000 0101 0 </td><td> 0 </td></tr>
 <tr><td> 101 </td><td> Si memorizza in CHK l'indirizzo di ritorno (che è l'istruzione successiva a quella attuale, puntata gia dal PC), cioè 102 e si passa all'indirizzo successivo a CHK, <br> ovvero 107 (che verrà puntato dal PC, poiché sarà la prossima istruzione da eseguire) </td><td> 0000 0001 0000 0101 </td><td> 0 </td></tr>
@@ -46,6 +44,7 @@ END
 <tr><td> 103 </td><td> Esecuzione completata, fermiamo la macchina </td><td> 0000 0000 1000 0011 </td><td> 1 </td></tr></tbody></table>
 
 <h3>Risultato in AC = 0083 HEX</h3>
+</details>
 
 <hr>
 
@@ -85,7 +84,8 @@ END <br>
 <tr><td>  </td><td> END </td></tr></tbody></table>
 
 
-<h1>Risoluzione Esercizio 2</h1>
+<details>
+<summary>Soluzione esercizio 2 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th>  </th><th> Contenuto di AC </th><th> Contenuto E </th></thead><tbody>
 <tr><td> 100 </td><td> Si carica in AC X, che ha il contenuto che vedete in tabella. </td><td> 0000 0001 0000 0101 </td><td> 0 </td></tr>
@@ -98,6 +98,7 @@ END <br>
 <tr><td> 104 </td><td> Esecuzione completata, fermiamo la macchina </td><td> 0000 0000 0000 0001 </td><td> 0 </td></tr></tbody></table>
 
 <h3>Risultato in AC = 0001 HEX</h3>
+</details>
 
 <hr>
 
@@ -126,7 +127,8 @@ END<br>
 <tr><td>107 </td><td> HLT </td></tr>
 <tr><td>  </td><td>END</td></tr></tbody></table>
 
-<h1>Risoluzione Esercizio 3</h1>
+<details>
+<summary>Soluzione esercizio 3 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th>  </th><th> Contenuto di AC </th><th> Contenuto E </th></thead><tbody>
 <tr><td> 100 </td><td> Carichiamo il contenuto della cella 104 in AC </td><td> 1001 0001 0000 0011 </td><td> 0 </td></tr>
@@ -137,6 +139,7 @@ END<br>
 <tr><td> 107 </td><td> Esecuzione completata, fermiamo la macchina </td><td> 1001 0001 1101 0011 </td><td> 0 </td></tr></tbody></table>
 
 <h3>Risultato in AC = 91D3 HEX</h3>
+</details>
 
 <hr>
 
@@ -165,7 +168,8 @@ END<br>
 <tr><td>107 </td><td> HLT </td></tr>
 <tr><td>  </td><td>END</td></tr></tbody></table>
 
-<h1>Risoluzione Esercizio 4</h1>
+<details>
+<summary>Soluzione esercizio 4 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th>  </th><th> Contenuto di AC </th><th> Contenuto E </th></thead><tbody>
 <tr><td> 100 </td><td> Carichiamo il contenuto della cella 104 in AC </td><td> 1001 0001 0000 0011 </td><td> 0 </td></tr>
@@ -176,6 +180,7 @@ END<br>
 <tr><td> 107 </td><td> Esecuzione completata, fermiamo la macchina </td><td> 1001 0010 0110 1101 </td><td> 0 </td></tr></tbody></table>
 
 <h3>Risultato in AC = 926D HEX</h3>
+</details>
 
 <hr>
 
@@ -204,7 +209,8 @@ END<br>
 <tr><td>107 </td><td>HLT</td></tr>
 <tr><td>  </td><td>END </td></tr></tbody></table>
 
-<h1>Risoluzione Esercizio 5</h1>
+<details>
+<summary>Soluzione esercizio 5 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th> </th><th> Contenuto AC </th><th> Contenuto E </th></thead><tbody>
 <tr><td>100 </td><td> Carichiamo il contenuto della cella 106 in AC </td><td>1011 0001 0000 0011 </td><td>0 </td></tr>
@@ -215,6 +221,7 @@ END<br>
 <tr><td>107 </td><td> Esecuzione completata, fermiamo la macchina </td><td> 0101 1000 1011 0011 </td><td> 1 </td></tr></tbody></table>
 
 <h3>Risultato in X = 58B3 HEX, Y = 0102 HEX</h3>
+</details>
 
 <hr>
 
@@ -243,7 +250,8 @@ END<br>
 <tr><td>107 </td><td>HLT</td></tr>
 <tr><td>  </td><td>END </td></tr></tbody></table>
 
-<h1>Risoluzione Esercizio 6</h1>
+<details>
+<summary>Soluzione esercizio 6 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th> </th><th> Contenuto AC </th><th> Contenuto E </th></thead><tbody>
 <tr><td>100 </td><td> Carichiamo il contenuto della cella 106 in AC </td><td>1011 0001 0000 0011 </td><td>0 </td></tr>
@@ -254,6 +262,7 @@ END<br>
 <tr><td>107 </td><td> Esecuzione completata, fermiamo la macchina </td><td> 0110 0101 0010 0110 </td><td> 1 </td></tr></tbody></table>
 
 <h3>Risultato in X = 6526 HEX, Y = 0102 HEX</h3>
+</details>
 
 <hr>
 
@@ -288,7 +297,8 @@ END<br>
 <tr><td>88A </td><td> HLT </td></tr>
 <tr><td>  </td><td>END </td></tr></tbody></table>
 
-<h1>Risoluzione Esercizio 7</h1>
+<details>
+<summary>Soluzione esercizio 7 :question:</summary><br>
 
 <table><thead><th>Indirizzo </th><th> </th><th> Contenuto AC </th><th> Contenuto X </th></thead><tbody>
 <tr><td>880 </td><td> Si carica X in AC </td><td> 0000 0000 0000 0000 </td><td> 0000 0000 0000 0000 </td></tr>
@@ -303,6 +313,7 @@ END<br>
 <tr><td>88A </td><td> Esecuzione completata, fermiamo la macchina </td><td> 1000 1010 1000 0001 </td><td> 0001 1000 1000 0001 </td></tr></tbody></table>
 
 <h2>Risultato in X = 1881 HEX, AC = 8A81</h2>
+</details>
 
 <hr>
 
@@ -331,6 +342,9 @@ END<br>
 <tr><td>20C </td><td>HLT </td></tr>
 <tr><td>  </td><td> END </td></tr></tbody></table>
 
+<details>
+<summary>Soluzione esercizio 8 :question:</summary><br>
+
 <table><thead><th> Indirizzo </th><th> </th><th> Contenuto AC </th><th> Contenuto dell'indirizzo 20A </th></thead><tbody>
 <tr><td>205 </td><td> Cancelliamo il contenuto di AC </td><td> 0000 0000 0000 0000 </td><td> 1000 0100 0001 1000 </td></tr>
 <tr><td>206 </td><td> Cancelliamo il contenuto di E </td><td> 0000 0000 0000 0000 </td><td> 1000 0100 0001 1000 </td></tr>
@@ -341,6 +355,7 @@ END<br>
 <tr><td>20C </td><td> Esecuzione completata, fermiamo la macchina </td><td> 0100 0010 0000 1100 </td><td> 0100 0010 0000 1100 </td></tr></tbody></table>
 
 <h2>Risultato in AC = 420C HEX</h2>
+</details>
 
 <hr>
 
@@ -361,8 +376,7 @@ X, DEC -1<br>
 Y, -----<br>
 END<br>
 </code></pre>
-
-Quale valore deve avere Y per avere come risultato in X : F040 HEX ?<br>
+## Quale valore deve avere Y per avere come risultato in X : F040 HEX ?<br>
 <br>
 <table><thead><th> Indirizzo </th><th> Contenuto binario </th><th> ORG 100 </th></thead><tbody>
 <tr><td>100	</td><td>	0010 0001 0000 1010</td><td>	LDA X </td></tr>
@@ -379,7 +393,8 @@ Quale valore deve avere Y per avere come risultato in X : F040 HEX ?<br>
 <tr><td>10B	</td><td>	0000 0001 0000 0101</td><td>	Y</td></tr>
 <tr><td>  </td><td>  </td><td> END </td></tr></tbody></table>
 
-<h1>Risoluzione Esercizio 9</h1>
+<details>
+<summary>Soluzione esercizio 9 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th> </th><th> Contenuto E </th><th>Contenuto AC</th><th> Contenuto X </th></thead><tbody>
 <tr><td>100 </td><td> Carichiamo X in AC </td><td> 0 </td><td> 1111 1111 1111 1111 </td><td> 1111 1111 1111 1111 </td></tr>
@@ -398,6 +413,7 @@ Quale valore deve avere Y per avere come risultato in X : F040 HEX ?<br>
 <table><thead><th> Contenuto dell'indirizzo 105, corrispondente all'istruzione CIL </th><th>0111 0000 0100 0000 </th><th> + </th></thead><tbody>
 <tr><td> Contenuto di X dopo l'esecuzione dell'istruzione all'indirizzo 106 </td><td>1000 0000 0000 0000 </td><td> = </td></tr>
 <tr><td>  </td><td> 1111 0000 0100 0000 </td></tr></tbody></table>
+</details>
 
 <hr>
 
@@ -434,7 +450,8 @@ END<br>
 <tr><td>10B </td><td> HLT </td></tr>
 <tr><td>  </td><td>END </td></tr></tbody></table>
 
-<h1>Risoluzione Esercizio 10</h1>
+<details>
+<summary>Soluzione esercizio 10 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th> </th><th> Contenuto E </th><th> Contenuto AC </th><th> Contenuto X </th></thead><tbody>
 <tr><td> 100 </td><td> Carichiamo il contenuto di X in AC </td><td> 0 </td><td> 0000 0000 0000 0000 </td><td> 0000 0000 0000 0000 </td></tr>
@@ -450,3 +467,4 @@ END<br>
 <tr><td> 10B </td><td> Esecuzione completata, fermiamo la macchina </td><td> 0 </td><td> 0010 0001 0000 1001 </td><td> 0011 1100 0000 0000 </td></tr></tbody></table>
 
 <h2>Risultato in AC = 2109 HEX, X = 3C00 HEX -> <code>STA C00</code></h2>
+</details>
