@@ -1,6 +1,4 @@
-# pypdp8 reference #
-
-### Tipi di istruzioni ###
+## Tipi di istruzioni ##
 
 **Schema in base ai bit:**
 
@@ -49,7 +47,7 @@ Bit 5 - 16 = operazione da eseguire.
 
 Presentano sempre la configurazione 1111 nei bit dall'uno al 4.
 
-### Registri disponibili ###
+## Registri disponibili ##
 
   * Program Counter (PC) 12 bit
   * Memory Address Register (MAR) 12 bit
@@ -60,7 +58,7 @@ Presentano sempre la configurazione 1111 nei bit dall'uno al 4.
   * Operation Code (OPR) 3 bit
   * S, F ed R da 1 bit (appartenenti all'Unità di Controllo)
 
-### Istruzioni disponibili: ###
+## Istruzioni disponibili: ##
 
 **Memory Reference Istructions**
 
@@ -109,7 +107,7 @@ Nei manuali ufficiali, il registro di estensione **E** (chiamato **LINK**) dopo 
 
 **NOTA Generale** = Tutti gli indirizzi sono indicati in esadecimale (**HEX**), non in decimale (DEC).
 
-### Ciclo di esecuzione
+## Ciclo di esecuzione
 
 Sono coinvolti 4 fasi per un ciclo completo, ma non tutti sono indispensabili per concludere il ciclo:
 
