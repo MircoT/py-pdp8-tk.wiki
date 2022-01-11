@@ -73,7 +73,7 @@ END <br>
 <tr><td>102 </td><td> BSA CHK </td></tr>
 <tr><td>103 </td><td> INC </td></tr>
 <tr><td>104 </td><td> HLT </td></tr>
-<tr><td>105 </td><td> X, AND Y </td><td> 0000 0001 0000 0101</td></tr>
+<tr><td>105 </td><td> X, AND Y </td><td> 0000 0001 0000 0110</td></tr>
 <tr><td>106 </td><td> Y, HEX 200 </td><td> 0000 0010 0000 0000 </td></tr>
 <tr><td>107 </td><td> CHK, HEX 0 </td></tr>
 <tr><td>108 </td><td> CIL </td></tr>
@@ -88,7 +88,7 @@ END <br>
 <summary>Soluzione esercizio 2 :question:</summary><br>
 
 <table><thead><th> Indirizzo </th><th>  </th><th> Contenuto di AC </th><th> Contenuto E </th></thead><tbody>
-<tr><td> 100 </td><td> Si carica in AC X, che ha il contenuto che vedete in tabella. </td><td> 0000 0001 0000 0101 </td><td> 0 </td></tr>
+<tr><td> 100 </td><td> Si carica in AC X, che ha il contenuto che vedete in tabella. </td><td> 0000 0001 0000 0110 </td><td> 0 </td></tr>
 <tr><td> 101 </td><td> Si fa un AND tra AC ed il contenuto di Y </td><td> 0000 0000 0000 0000 </td><td> 0</td></tr>
 <tr><td> 102 </td><td> Si memorizza in CHK l'indirizzo di ritorno (che è l'istruzione successiva a quella attuale, puntata gia dal PC), cioè 103 e si passa all'indirizzo successivo a CHK, <br> ovvero 108(che verrà puntato dal PC, poiché sarà la prossima istruzione da eseguire) </td><td> 0000 0000 0000 0000 </td><td> 0 </td></tr>
 <tr><td> 108 </td><td> Spostiamo verso sinistra i bit in E-AC </td><td> 0000 0000 0000 0000 </td><td> 0 </td></tr>
